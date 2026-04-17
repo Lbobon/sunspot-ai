@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.streamlit/secrets.toml
+*.jpg
+*.png
+*.pyc
+_fix*.py
+_rewrite.py
+_enhance.py
+ai_everywhere-webapp/
